@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++: g++.exe compilar y depurar el archivo activo",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+      "args": [],
+      "cwd": "${fileDirname}",
+      "stopOnEntry": false,
+      "terminal": "integrated",
+      "console": "integratedTerminal",
+      "breakpointMode": "path",
+      "preLaunchTask": "C/C++: g++.exe compilar un archivo activo"
+    }
+  ]
+}
